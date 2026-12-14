@@ -3,20 +3,99 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="msvalidate.01" content="C47650D582988B858A13E85F0836493C" />
   <title>kv244 projects: NeonSynth, a free VST3 synth for learning DSP</title>
   <meta name="description" content="Projects by Razvan Julian Petrescu, including NeonSynth, a free open-source VST3 and standalone synthesizer for learning DSP.">
   <link rel="canonical" href="https://kv244.github.io/">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#050a08">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="kv244">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="kv244 projects: NeonSynth, a free VST3 synth for learning DSP">
+  <meta property="og:description" content="Projects by Razvan Julian Petrescu, including NeonSynth, a free open-source VST3 and standalone synthesizer for learning DSP.">
+  <meta property="og:url" content="https://kv244.github.io/">
+  <meta property="og:image" content="https://kv244.github.io/assets/social-preview.png">
+  <meta property="og:image:alt" content="NeonSynth, a free open-source educational synthesizer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="kv244 projects: NeonSynth, a free VST3 synth for learning DSP">
+  <meta name="twitter:description" content="Projects by Razvan Julian Petrescu, including NeonSynth, a free open-source VST3 and standalone synthesizer for learning DSP.">
+  <meta name="twitter:image" content="https://kv244.github.io/assets/social-preview.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kv244.github.io/#website",
+        "url": "https://kv244.github.io/",
+        "name": "kv244",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://kv244.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kv244.github.io/#person",
+        "name": "Razvan Julian Petrescu",
+        "url": "https://kv244.github.io/",
+        "sameAs": ["https://github.com/kv244"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://kv244.github.io/NeonSynth/#software",
+        "name": "NeonSynth",
+        "url": "https://kv244.github.io/NeonSynth/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows",
+        "isAccessibleForFree": true,
+        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "author": { "@id": "https://kv244.github.io/#person" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="./assets/fonts/VT323-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #050a08; color: #b8f5d8; font: 16px/1.6 "IBM Plex Mono", ui-monospace, monospace; }
-    main { max-width: 34rem; padding: 2rem; }
-    a { color: #3dffb0; }
+    @font-face { font-family: "VT323"; src: url("./assets/fonts/VT323-Regular.woff2") format("woff2"); font-display: swap; }
+    @font-face { font-family: "IBM Plex Mono"; src: url("./assets/fonts/IBMPlexMono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "IBM Plex Mono"; src: url("./assets/fonts/IBMPlexMono-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+    :root { color-scheme: dark; --phosphor: #c8ffe6; --dim: #6fae95; --glow: #3dffb0; --cyan: #19e6ff; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(ellipse 90% 70% at 50% 35%, #07170f 0%, #041009 55%, #010402 100%) fixed; color: var(--phosphor); font: 16px/1.65 "IBM Plex Mono", ui-monospace, monospace; }
+    main { max-width: 38rem; padding: 2rem; }
+    h1 { font-family: "VT323", ui-monospace, monospace; font-weight: 400; font-size: clamp(2.6rem, 8vw, 3.6rem); line-height: 1.05; margin: 0 0 1rem; color: var(--phosphor); text-shadow: 0 0 6px rgba(61, 255, 176, 0.55), 0 0 18px rgba(61, 255, 176, 0.18); }
+    h2 { font-size: 1rem; font-weight: 600; margin: 2rem 0 0.5rem; color: var(--glow); }
+    p { color: var(--dim); margin: 0 0 1rem; }
+    ul { margin: 0; padding-left: 1.2rem; color: var(--dim); }
+    li { margin: 0.25rem 0; }
+    a { color: var(--cyan); }
+    a:focus-visible { outline: 2px solid var(--glow); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
 </head>
 <body>
   <main>
     <h1>kv244</h1>
-    <p><a href="https://kv244.github.io/NeonSynth/">NeonSynth</a>: a free, open-source VST3 and standalone synthesizer for learning DSP.</p>
-    <p><a href="https://github.com/kv244">More on GitHub</a></p>
+    <p>Projects by Razvan Julian Petrescu: audio, DSP and low-level code, in Python, C and assembly.</p>
+
+    <h2>NeonSynth</h2>
+    <p>A free, open-source VST3 and standalone synthesizer for learning DSP. A live oscilloscope and spectrum analyser show how a single waveform is built, with readable C++/JUCE code and free textbooks.</p>
+    <ul>
+      <li><a href="https://kv244.github.io/NeonSynth/">NeonSynth website</a> (English, Romanian, Indonesian)</li>
+      <li><a href="https://github.com/kv244/NeonSynth/releases/latest">Download the latest release</a> (Windows installer, user manual, DSP book)</li>
+      <li><a href="https://github.com/kv244/NeonSynth/tree/master/demos">Audio demos</a> for every factory preset</li>
+      <li><a href="https://github.com/kv244/NeonSynth">Source code</a> (AGPL-3.0)</li>
+    </ul>
+
+    <h2>Elsewhere</h2>
+    <ul>
+      <li><a href="https://github.com/kv244">kv244 on GitHub</a></li>
+    </ul>
   </main>
 </body>
 </html>
